@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#F3E9F3" />
+  <title>ليلة زفافي — دعوة خاصة</title>
+  <meta name="description" content="مرحبًا بكم في ليلة زفافي — يوم الجمعة ٢٣ رجب ١٤٤٨ هـ" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_SA" />
+  <meta property="og:title" content="ليلة زفافي — دعوة خاصة" />
+  <meta property="og:description" content="مرحبًا بكم في ليلة زفافي — الجمعة ٢٣ رجب ١٤٤٨ هـ الموافق ١ يناير ٢٠٢٧ م" />
+  <meta property="og:image" content="https://anashamzah171-lgtm.github.io/laylat-zafafi/social/og-door.jpg" />
+  <meta property="og:image:secure_url" content="https://anashamzah171-lgtm.github.io/laylat-zafafi/social/og-door.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:alt" content="باب خشبي منقوش تحيط به زهور ليلكية، وعبارة ليلة زفافي" />
+  <meta property="og:url" content="https://anashamzah171-lgtm.github.io/laylat-zafafi/" />
+  <meta property="og:site_name" content="ليلة زفافي" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://anashamzah171-lgtm.github.io/laylat-zafafi/social/og-door.jpg" />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="./assets/door/door-left.webp" as="image" />
+  <link rel="preload" href="./assets/door/door-right.webp" as="image" />
+  <link rel="preload" href="./assets/door/arch.webp" as="image" />
+  <link rel="preload" href="./assets/fonts/ArefRuqaa-Bold.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./assets/fonts/Amiri-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <script type="module" crossorigin src="./assets/main-DcjsT6FS.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-CoRwUPFP.css">
+</head>
+<body class="is-locked">
+  <a class="skip-link" href="#details">الانتقال إلى تفاصيل الدعوة</a>
+
+  <!-- ============================== FILM ============================== -->
+  <section id="film" class="film" aria-label="الحكاية المصوّرة: ليلة زفافي">
+    <div class="film__frame" aria-hidden="true"><div id="stage-root"></div><video id="film-video" class="film__video" playsinline webkit-playsinline preload="none" disablepictureinpicture disableremoteplayback></video></div>
+
+    <div class="gate" id="gate">
+      <p class="gate__kicker" data-ev="wording.cover"></p>
+      <button class="gate__door" id="open-door" aria-label="اضغطي على الباب لفتح الدعوة"><span class="gate__pulse" aria-hidden="true"></span></button>
+      <div class="gate__actions">
+        <p class="gate__hint">اضغطي لفتح الدعوة</p>
+        <button class="btn btn--ghost" id="open-silent">فتح بدون موسيقى</button>
+      </div>
+    </div>
+
+    <div class="film__ui" id="film-ui" hidden>
+      <button class="chip" id="sound-toggle" aria-pressed="true"><span class="chip__icon" aria-hidden="true">♪</span><span class="chip__label">كتم الموسيقى</span></button>
+      <button class="chip" id="skip">تخطّي المقدمة</button>
+    </div>
+    <div class="loader" id="loader" hidden aria-live="polite"><span class="loader__bloom" aria-hidden="true"></span><span>لحظات وتُفتح الأبواب…</span></div>
+  </section>
+
+  <!-- ============================== DETAILS ============================== -->
+  <main id="details" tabindex="-1">
+    <section class="sec sec--hero">
+      <div class="hero-flowers" id="hero-flowers" aria-hidden="true"></div>
+      <p class="kicker" data-ev="wording.cover"></p>
+      <h1 class="title gold" data-ev="wording.title"></h1>
+      <p class="lead">مرحبًا بكم في ليلة زفافي</p>
+      <p class="lead lead--soft">بكل الحب والسرور، يسرّني دعوتكم لمشاركتي فرحة زفافي</p>
+      <p class="tap-hint">المسي الزهور لتتفتّح ✿</p>
+    </section>
+
+    <section class="sec sec--countdown" id="countdown" aria-live="polite">
+      <div class="count">
+        <p class="count__title" id="count-title">باقي على ليلة العمر</p>
+        <div class="count__grid" id="count-grid">
+          <div class="unit" data-u="d"><span class="num">٠</span><span class="lbl">يوم</span></div>
+          <div class="unit" data-u="h"><span class="num">٠</span><span class="lbl">ساعة</span></div>
+          <div class="unit" data-u="m"><span class="num">٠</span><span class="lbl">دقيقة</span></div>
+          <div class="unit" data-u="s"><span class="num">٠</span><span class="lbl">ثانية</span></div>
+        </div>
+        <p class="count__done" id="count-done" hidden>تمّت فرحتي بحضوركم</p>
+      </div>
+    </section>
+
+    <section class="sec sec--venue" id="venue">
+      <h2 class="h2">تفاصيل الحفل</h2>
+      <ol class="timeline">
+        <li class="tl-item"><img src="./assets/icons/calendar.svg" alt="" class="tl-icon" /><div><p class="tl-k">التاريخ</p><p class="tl-v">يوم <span data-ev="date.weekdayAr"></span> <span data-ev="date.hijriAr"></span></p><p class="tl-s">الموافق <span data-ev="date.gregorianAr"></span></p></div></li>
+        <li class="tl-item"><img src="./assets/icons/clock.svg" alt="" class="tl-icon" /><div><p class="tl-k">موعد الاستقبال</p><p class="tl-v" id="time-v">يُعلَن قريبًا بإذن الله</p></div></li>
+        <li class="tl-item" data-req="venue.name"><img src="./assets/icons/pin.svg" alt="" class="tl-icon" /><div><p class="tl-k">المكان</p><p class="tl-v" data-ev="venue.name"></p><p class="tl-s" data-ev="venue.city"></p></div></li>
+      </ol>
+      <p class="note note--rule" data-req="instructions" data-ev="instructions"></p>
+      <div class="map" id="map" data-req="venue.lat" hidden></div>
+      <div class="dir" data-req="venue.lat">
+        <button class="btn btn--gold" id="directions" aria-expanded="false" aria-controls="dir-sheet">الحصول على الاتجاهات</button>
+        <div class="dir__sheet" id="dir-sheet" hidden>
+          <a class="dir__opt" id="dir-google" target="_blank" rel="noopener">خرائط Google</a>
+          <a class="dir__opt" id="dir-apple" target="_blank" rel="noopener">خرائط Apple</a>
+          <a class="dir__opt" id="dir-waze" target="_blank" rel="noopener">Waze</a>
+          <button class="dir__opt" id="dir-copy">نسخ الموقع</button>
+        </div>
+      </div>
+      <button class="btn btn--ghost" id="add-calendar">إضافة إلى التقويم</button>
+    </section>
+
+    <section class="sec sec--rings" id="rings">
+      <h2 class="h2">بحضوركم تكتمل فرحتي</h2>
+      <div class="rings" id="rings-box" role="img" aria-label="خاتما الزفاف — اسحبي لتدويرهما">
+        <div class="rings__wreath" id="rings-wreath"></div>
+        <img class="rings__img" id="rings-img" src="./assets/scenes/rings.webp" alt="" draggable="false" />
+      </div>
+      <p class="tap-hint">اسحبي الخاتمين لتدويرهما</p>
+    </section>
+
+    <section class="sec sec--closing">
+      <button class="btn btn--gold" id="replay">إعادة مشاهدة الدعوة</button>
+      <p class="fine">دعوة تجريبية — جميع الرسوم أصلية، والموسيقى مرخّصة (انظري الاعتمادات).</p>
+      <details class="credits"><summary>الاعتمادات</summary><div id="credits-list"></div></details>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <audio id="film-audio" preload="auto" playsinline></audio>
+</body>
+</html>
